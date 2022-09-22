@@ -3,7 +3,7 @@
 ## Summary
 We propose to test NIN predictions in a prospective study with 225 African American youth (ages 18-19) and their primary caregivers from Georgia. This is a critical development juncture, when rates of drug use and unhealthy eating escalate rapidly among African Americans. At Time 1 (T1) and T2 (2.5 years later), we will collect data on youths’ peripheral inflammation, fMRI scanning of threat-, reward-, and executive control neural activity, and assessments of stress exposure, drug use, unhealthy eating behaviors, and cardiometabolic risk. This design advances science by testing theory-driven hypotheses that integrate three neural systems associated with addiction and the transactions of these systems with inflammation over time.
 
-## We test the following hypotheses 
+## Hypotheses 
 Aim 1. NIN associations among African Americans. We expect that (a) high threat, low reward, and low
 executive control neural activity will be associated with peripheral inflammation, and (b) stress exposure will
 moderate these associations, such that heightened stress exposure will increase the associations’ magnitudes.
